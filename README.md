@@ -119,9 +119,7 @@ python main.py
 
 
 
-# Contact
-[Telegram](https://t.me/alpha4sol)
-- Telegram : @alpha4sol
+
 
 
 ## Disclaimer
